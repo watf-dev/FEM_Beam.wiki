@@ -1,17 +1,16 @@
 Welcome to the FEM_Beam wiki!
 
-# Problem Set up
-The cantilever beam whose left edge is constrained is employed here.  
-[pic].  
-One downwards vertical load is applied at the right top node.
+# Problem Setup
+The simulation involves a cantilever beam with its left edge fully constrained.
+A downward vertical load is applied at the top-right node.
 
 # Pre Processing
 ## Mesh Generation
 ```
 ./run.sh arg1 arg2
 ```
-- arg1: the element number in the x direction. 
-- arg2: the element number in the y direction.  
+- arg1: number of elements in the x-direction. 
+- arg2: number of elements in the y-direction.  
 
 Note: the mesh size is defined in here -> link
 - mesh.cfg: mesh config file
@@ -22,11 +21,11 @@ Note: the mesh size is defined in here -> link
 
 # FEM solver
 
-## Post Processing
-# Visualize the result
+# Post Processing
+## Visualize the result
 
-# Calculate Stresses
+## Calculate Stresses
 
-# Convergence Check
+## Convergence Check
 
-# Make Figures
+## Make Figures
